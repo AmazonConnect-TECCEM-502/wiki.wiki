@@ -18,7 +18,7 @@
 1. [First Section](#first)
     1. [Nested Section](#nested)
 2. [Second Section](#second)
-3. [Page Link](https://github.com/isaac-co/wiki/wiki/Page-Template)
+3. [Page Link](https://github.com/AmazonConnect-TECCEM-502/wiki/wiki/Template-Page)
 
 
 # First Section <a name="first"/>
